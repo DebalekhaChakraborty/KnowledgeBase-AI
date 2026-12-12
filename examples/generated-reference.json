@@ -1,0 +1,18 @@
+{
+  "description": "Synthetic retrieval response based on rag_query.py",
+  "sample": {
+    "status": "success",
+    "message": "Successfully queried corpus 'demo'",
+    "query": "Where can I find the onboarding checklist?",
+    "corpus_name": "demo",
+    "results": [
+      {
+        "source_uri": "gs://example-bucket/onboarding.md",
+        "source_name": "onboarding.md",
+        "text": "Open the team handbook and select First week to find the onboarding checklist.",
+        "score": 0.87
+      }
+    ],
+    "results_count": 1
+  }
+}
